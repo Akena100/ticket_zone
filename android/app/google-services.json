@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "555698710784",
+    "project_id": "grabpaq",
+    "storage_bucket": "grabpaq.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555698710784:android:4bf4d26a13a2acd1306be5",
+        "android_client_info": {
+          "package_name": "com.id.grab_pack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6atzPgMT51hYgSDxZUZBExiMdbLl3YkU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555698710784:android:0bd593a7ef80531d306be5",
+        "android_client_info": {
+          "package_name": "com.id.grab_pack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6atzPgMT51hYgSDxZUZBExiMdbLl3YkU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
